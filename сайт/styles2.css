@@ -1,0 +1,394 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+    background-color: #181717;
+    color: #fff;
+    margin: 0;
+    padding: 0;
+    font-weight: 400;
+    margin-bottom: 100px;
+}  
+
+p {
+    font-weight: 400;
+}
+
+
+h1, h2, h3, h4, h5, h6 {
+    margin: 0;
+}
+
+h2 {
+    font-size: 54px;
+    letter-spacing: 0.07em;
+}
+
+.container {
+    margin-top: -20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.name {
+    margin-top: 100px;
+    text-align: center;
+}
+
+.registry {
+    margin-top: 80px;
+    width: 695px;
+    
+}
+
+.category {
+    font-family: Montserrat;
+    font-size: 20px;
+    font-weight: 500;
+    margin-top: 30px;
+}
+
+.gender {
+    display: flex;
+    align-items: center;
+    gap: 10px; /* Расстояние между чекбоксами */
+    
+}
+
+.gender label {
+    font-family: Montserrat;
+    font-size: 24px;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.7);       
+}
+
+input[type="radio"] {
+    width: 30px;
+    height: 30px; 
+}
+
+.gender input[type="radio"] { /* Дополнительные стили для радиокнопок внутри контейнера .gender*/
+    appearance: none; /* Сброс стандартных стилей */
+    box-sizing: border-box;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    background: rgba(255, 255, 255, 0.16);
+    transition: all 0.25s ease-in-out; /* Анимация */
+    position: relative;
+}
+
+.gender input[type="radio"]:checked::after { /* Псевдоэлемент для отображения галочки при выборе радиокнопки*/
+    content: "\2713"; /* Символ галочки (Псевдокласс :checked применяется к элементам, которые находятся в состоянии "выбрано" (то есть отмечены пользователем)) */ 
+    font-size: 22px; /* Размер галочки */
+    color: #fff; 
+    position: absolute; 
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -55%); /* Центрируем галочку */
+}
+
+.input__box {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    margin-top: 20px;
+}
+
+.input__box input {
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.16);
+    border: none;
+    outline: none;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    font-size: 20px;
+    color: rgba(255, 255, 255, 0.4);
+    letter-spacing: 0.07em;
+    font-family: Jost;
+    padding: 16px 0 16px 20px;
+}
+
+.input__box input {
+    color: #fff;
+}
+
+.agreement {
+    color: rgb(255, 255, 255);
+    font-family: Jost;
+    font-size: 20px;
+    font-weight: 400;
+    margin-top: 30px;
+    display: flex;
+    gap: 10px; /* Отступ между чекбоксом и текстом */
+}
+
+.agreement input {
+    margin: 0;
+}
+
+.button {
+    background-color:  #181717;
+    margin-top: 74px;
+    display: inline-block;
+    font-family: Montserrat;
+    font-size: 20px;
+    font-weight: 600;
+    padding: 23px 45px;
+    color: white; 
+    box-sizing: border-box;
+    border: 1.5px solid rgba(255, 255, 255, 0.7);
+}
+
+.button:hover {
+    border: 1.5px solid rgb(247, 223, 6);
+}
+
+input[type="date"]:focus { /* Стиль для фокуса на поле типа date (:focus — Псевдокласс, применяемый к элементу, когда он получает фокус (например, при клике мышью или переходе с клавиатуры))*/
+    outline: none; /* Убирает стандартную рамку выделения, которая появляется вокруг элемента при получении фокуса*/
+    border: 1px solid #007bff;
+    box-shadow: 0 0 5px rgba(0,123,255,0.5);
+}
+
+input[type="date"]::placeholder { /*::placeholder — псевдокласс, который применяет стиль к текстовому содержимому, указанному в качестве placeholder (заполняющего текста) внутри элемента ввода*/
+    color: #999; /* селектор, который выбирает все элементы <input>, имеющие тип date*/
+}
+
+input[type="checkbox"] {
+    width: 30px; 
+    height: 30px; 
+    appearance: none; /* Сброс стандартных стилей */
+    box-sizing: border-box;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    background: rgba(255, 255, 255, 0.16);
+    transition: all 0.25s ease-in-out; /* Анимация (ease-in-out означает, что анимация начнется медленно, ускорится до середины, а затем снова замедлится к концу)*/
+    position: relative;
+}
+
+input[type="checkbox"]:checked::after {
+    content: "\2713"; /* Символ галочки */
+    font-size: 22px; /* Размер галочки */
+    color: #fff; 
+    position: absolute; 
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -55%); /* Центрируем галочку */
+}
+
+.date input[type="date"] { /* Селектор для полей ввода даты, находящихся внутри элемента с классом .date*/
+    font-family: Jost;
+    font-size: 20px;
+    font-weight: 400;
+    padding: 16px 0 16px 20px;
+    box-sizing: border-box;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    background: rgba(255, 255, 255, 0.16);
+    color: rgba(255, 255, 255, 0.4);
+    width: 100%; /* Ширина поля */
+    border-radius: 0; 
+}
+
+.date input[type="date"]::-webkit-calendar-picker-indicator { /* Псевдоэлемент, который выбирает индикатор календаря в браузерах WebKit (Chrome, Safari и др.)*/
+    filter: invert(100%); /* Инвертирует цвета индикатора календаря*/
+}
+
+/* Стиль для активной даты */
+.date input[type="date"]:valid { /* Псевдокласс, применяемый к элементам, содержащим корректные данные согласно типу ввода*/
+    color: #fff; /* Цвет введенной даты */
+}
+
+@media (max-width: 768px) {
+    
+    h2 {
+        font-size: 22px;
+        letter-spacing: 0.07em;
+    }
+    
+    .container {
+        margin-top: -20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    
+    * {
+        box-sizing: border-box;
+    }
+    
+    .name {
+        margin-top: 60px;
+    }
+    
+    .registry {
+        margin-top: 40px;
+        width: 448px;
+        
+    }
+    
+    .category {
+        font-size: 16px;
+        font-weight: 500;
+        margin-top: 25px;
+    }
+    
+    .gender label {
+        font-family: Montserrat;
+        font-size: 18px;
+        font-weight: 500;      
+    }
+    
+    input[type="radio"] {
+        width: 22px; 
+        height: 22px; 
+    }
+    
+    .gender input[type="radio"]:checked::after {
+        font-size: 18px;
+    }
+    
+    .input__box {
+        margin-top: 15px;
+    }
+    
+    .input__box input {
+        font-size: 12px;
+        padding: 13px 0 13px 15px;
+    }
+    
+    .agreement {
+        font-size: 12px;
+        margin-top: 24px;
+    }
+    
+    .button {
+        margin-top: 45px;
+        font-size: 12px;
+        font-weight: 600;
+        padding: 16px 40px;
+    }
+    
+    input[type="checkbox"] {
+        width: 22px; 
+        height: 22px; 
+    }
+    
+    input[type="checkbox"]:checked::after {
+        content: "\2713"; /* Символ галочки */
+        font-size: 18px; /* Размер галочки */
+    }
+    
+    .date input[type="date"] {
+        font-family: Jost;
+        font-size: 12px;
+        font-weight: 400;
+        padding: 13px 0 13px 15px;
+    }
+}
+
+@media (max-width: 500px) {
+    .registry {
+        width: 380px;
+    }
+}
+
+@media (max-width: 450px) {
+    .registry {
+        width: 320px;
+    }
+}
+
+
+@media (max-width: 360px) {
+    
+    h2 {
+        font-size: 22px;
+        letter-spacing: 0.07em;
+    }
+    
+    .container {
+        margin-top: -20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    
+    * {
+        box-sizing: border-box;
+    }
+    
+    .name {
+        margin-top: 60px;
+    }
+    
+    .registry {
+        margin-top: 40px;
+        width: 320px;
+        
+    }
+    
+    .category {
+        font-size: 14px;
+        font-weight: 500;
+        margin-top: 25px;
+    }
+    
+    .gender label {
+        font-family: Montserrat;
+        font-size: 16px;
+        font-weight: 500;      
+    }
+    
+    input[type="radio"] {
+        width: 18px; 
+        height: 18px; 
+    }
+    
+    .gender input[type="radio"]:checked::after {
+        font-size: 16px;
+    }
+    
+    .input__box {
+        margin-top: 15px;
+    }
+    
+    .input__box input {
+        font-size: 12px;
+        padding: 13px 0 13px 11px;
+    }
+    
+    .agreement {
+        font-size: 12px;
+        margin-top: 20px;
+    }
+    
+    .button {
+        margin-top: 40px;
+        font-size: 12px;
+        font-weight: 600;
+        padding: 16px 40px;
+    }
+    
+    input[type="checkbox"] {
+        width: 18px; 
+        height: 18px; 
+    }
+    
+    input[type="checkbox"]:checked::after {
+        content: "\2713"; /* Символ галочки */
+        font-size: 16px; /* Размер галочки */
+    }
+    
+    .date input[type="date"] {
+        font-family: Jost;
+        font-size: 12px;
+        font-weight: 400;
+        padding: 13px 0 13px 11px;
+    }
+}
+
+@media (max-width: 350px) {
+    .registry {
+        width: 280px;
+    }
+}

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="styles2.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Запись</title>
+</head>
+<body>
+   <h2 class="name">Запись</h2>
+   <div class="container">
+        <div class="registry">
+            <form action="#">
+                <p class="category">Пол</p>
+                <div class="gender">
+                    <label for="male">М</label>
+                    <input type="radio" id="male" name="gender" value="male" required>
+                    <label for="female">Ж</label>
+                    <input type="radio" id="female" name="gender" value="female">  
+                </div>
+                <div class="input__box">
+                    <input type="name" placeholder="Иванов Иван Иванович" required/>
+                </div>
+                <p class="category">Email</p>
+                <div class="input__box">
+                    <input type="mail" placeholder="nnn@yandex.ru" required/>
+                </div>
+                <p class="category">Телефон</p>
+                <div class="input__box">
+                    <input type="tel" placeholder="+7 (555) 555-55-55" required/>
+                </div>
+                <p class="category">Дата рождения</p>
+                <div class="date">
+                    <input type="date" id="dob" name="dob" required> <!-- Имя поля, под которым будут передаваться данные на сервер после отправки формы -->
+                </div>
+                <p class="category">Место жительства</p>
+                <div class="input__box">
+                    <input type="mail" placeholder="г. Москва, ул. Сибирская, д.1, кв.1" required/>
+                </div>
+                <p class="category">Промокод</p>
+                <div class="input__box">
+                    <input type="mail" placeholder="Введите промокод"/>
+                </div>
+                <div class="agreement">
+                    <input type="checkbox" id="agree" required>
+                    <label for="agree">Я согласен с политикой обработки персональных данных</label>
+                </div>
+                <button type="submit" class="button">Записаться</button>
+            </form>
+        </div>
+    </div>
+</body>
+<script src="запись.js"></script>
+</html>

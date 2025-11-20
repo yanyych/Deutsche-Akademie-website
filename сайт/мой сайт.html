@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"> 
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deutsche Akademie</title>
+</head>
+<body>
+   <header class="header">
+    <div class="container">
+        <img src="./img/logo.svg" alt="Логотип" class="header__logo">
+        <nav class="header__nav">
+            <ul class="header__list">
+                <li><a class="header__link" href="#Главная">Главная</a></li>
+                <li><a class="header__link" href="#Курсы">Курсы</a></li>
+                <li><a class="header__link" href="#Услуги">Услуги</a></li>
+                <li><a class="header__link" href="#Преподаватели">Преподаватели</a></li>
+                <li><a class="header__link" href="#Отзывы">Отзывы</a></li>
+                <li><a class="header__link" href="#О нас">О нас</a></li>
+                <li><a class="header__link" href="#Контакты">Контакты</a></li>
+            </ul>
+        </nav>
+        <div class="menu">
+            <input type="checkbox" id="menu__toggle" class="menu__toggle"> <!--элемент input с типом checkbox представляет собой флажок (чекбокс), который может находиться в двух состояниях -->
+            <label for="menu__toggle" class="menu__btn"> <!-- Метка label связывается с определенным элементом формы (с чекбоксом) -->
+                <img src="./img/burger.svg" alt="Меню" class="menu__icon">
+            </label>
+            <nav class="menu__box">
+                <ul>
+                    <label for="menu__toggle" class="close">&times;</label>
+                    <li><a class="menu__item menu-link" href="#Курсы">Курсы</a></li>
+                    <li><a class="menu__item menu-link" href="#Услуги">Услуги</a></li>
+                    <li><a class="menu__item menu-link" href="#Преподаватели">Преподаватели</a></li>
+                    <li><a class="menu__item menu-link" href="#Отзывы">Отзывы</a></li>
+                    <li><a class="menu__item menu-link" href="#О нас">О нас</a></li>
+                    <li><a class="menu__item menu-link" href="#Контакты">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </div>
+   </header>
+
+   <main class="main">
+    <section class="welcome text" id="Главная">
+        <div class="container">
+            <div class="welcome__text">
+                <h1 class="welcome__title">Deutsche Akademie</h1>
+                <p class="welcome__subtitle">Курсы немецкого языка</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="courses">
+        <h2 class="name" id="Курсы">Наши курсы</h2>
+        <div class="container">
+            <div class="container__phone">
+                <div class="container__block__cards">
+                    <a href="запись.html" class="desktop courses__card1">
+                        <img src="./img/a1.svg" alt="A1" class="courses__img1"> 
+                        <p class="title">Понедельник, среда 19:00-21:00</p>
+                        <p class="price__courses">31.000 руб.</p>
+                    </a>
+             
+                    <a href="запись.html" class="desktop courses__card2">
+                        <img src="./img/a2.svg" alt="A2" class="courses__img2"> 
+                        <p class="title">Понедельник, среда 19:00-21:00</p>
+                        <p class="price__courses">31.000 руб.</p>
+                    </a>
+             
+                    <a href="запись.html" class="desktop courses__card3">
+                        <img src="./img/b1.svg" alt="B1" class="courses__img3"> 
+                        <p class="title">Вторник, четверг 19:00-21:00</p>
+                        <p class="price__courses">31.000 руб.</p>
+                    </a>
+             
+                    <a href="запись.html" class="desktop courses__card4">
+                        <img src="./img/b2.svg" alt="B2" class="courses__img4"> 
+                        <p class="title">Вторник, четверг 19:00-21:00</p>
+                        <p class="price__courses">31.000 руб.</p>
+                    </a>
+                
+                
+                <!-- <div class="container__block2"> -->
+                    <a href="запись.html" class="desktop courses__card5">
+                        <img src="./img/c1.svg" alt="C1" class="courses__img5"> 
+                        <p class="title">Понедельник, среда 19:00-21:00</p>
+                        <p class="price__courses">31.000 руб.</p>
+                    </a>
+             
+                    <a href="запись.html" class="desktop courses__card6">
+                        <img src="./img/a1.svg" alt="A1" class="courses__img6"> 
+                        <p class="title">Суббота, воскресенье 10:00-12:00</p>
+                        <p class="price__courses">31.000 руб.</p>
+                    </a>
+                    <a href="запись.html" class="desktop courses__card7">
+                        <img src="./img/a2.svg" alt="A2" class="courses__img7"> 
+                        <p class="title">Суббота, воскресенье 10:00-12:00</p>
+                        <p class="price__courses">31.000 руб.</p>
+                    </a>
+              
+                    <a href="запись.html" class="desktop courses__card8">
+                        <img src="./img/b1.svg" alt="B1" class="courses__img8"> 
+                        <p class="title">Суббота, воскресенье 10:00-12:00</p>
+                        <p class="price__courses">31.000 руб.</p>
+                    </a>
+                <!-- </div> -->
+                
+                <!-- <div class="container__block3"> -->
+                    <a href="запись.html" class="desktop courses__card9">
+                        <img src="./img/b2.svg" alt="B2" class="courses__img9"> 
+                        <p class="title">Суббота, воскресенье 10:00-12:00</p>
+                        <p class="price__courses">31.000 руб.</p>
+                    </a>
+              
+                    <a href="запись.html" class="desktop courses__card10">
+                        <img src="./img/c1.svg" alt="C1" class="courses__img10"> 
+                        <p class="title">Суббота, воскресенье 10:00-12:00</p>
+                        <p class="price__courses">31.000 руб.</p>
+                    </a>
+             
+                    <a href="запись.html" class="courses__card__yellow1">
+                        <img src="./img/a1.yellow.svg" alt="A1" class="courses__img11"> 
+                        <p class="title">Понедельник - четверг 10:00-12:00</p>
+                        <p class="intensiv">интенсив</p>
+                        <p class="price__yellow">60.000 руб.</p>
+                    </a>
+             
+                    <a href="запись.html" class="courses__card__yellow2">
+                        <img src="./img/a2.yellow.svg" alt="A2" class="courses__img12"> 
+                        <p class="title">Понедельник - четверг 10:00-12:00</p>
+                        <p class="intensiv">интенсив</p>
+                        <p class="price__yellow">60.000 руб.</p>
+                    </a>
+
+                    
+                </div>
+                
+                <div class="hidden__cards" id="more__phone">
+                    <a href="запись.html" class="desktop courses__card__hidden7">
+                        <img src="./img/a2.svg" alt="A2" class="courses__img7"> 
+                        <p class="title">Суббота, воскресенье 10:00-12:00</p>
+                        <p class="price__courses">31.000 руб.</p>
+                    </a>
+              
+                    <a href="запись.html" class="desktop courses__card__hidden8">
+                        <img src="./img/b1.svg" alt="B1" class="courses__img8"> 
+                        <p class="title">Суббота, воскресенье 10:00-12:00</p>
+                        <p class="price__courses">31.000 руб.</p>
+                    </a>
+               
+                    <a href="запись.html" class="desktop courses__card__hidden9">
+                        <img src="./img/b2.svg" alt="B2" class="courses__img9"> 
+                        <p class="title">Суббота, воскресенье 10:00-12:00</p>
+                        <p class="price__courses">31.000 руб.</p>
+                    </a>
+              
+                    <a href="запись.html" class="desktop courses__card__hidden10">
+                        <img src="./img/c1.svg" alt="C1" class="courses__img10"> 
+                        <p class="title">Суббота, воскресенье 10:00-12:00</p>
+                        <p class="price__courses">31.000 руб.</p>
+                    </a>
+             
+                    <a href="запись.html" class="courses__card__yellow__hidden1">
+                        <img src="./img/a1.yellow.svg" alt="A1" class="courses__img11"> 
+                        <p class="title">Понедельник - четверг 10:00-12:00</p>
+                        <p class="intensiv">интенсив</p>
+                        <p class="price__yellow">60.000 руб.</p>
+                    </a>
+             
+                    <a href="запись.html" class="courses__card__yellow__hidden2">
+                        <img src="./img/a2.yellow.svg" alt="A2" class="courses__img12"> 
+                        <p class="title">Понедельник - четверг 10:00-12:00</p>
+                        <p class="intensiv">интенсив</p>
+                        <p class="price__yellow">60.000 руб.</p>
+                    </a>
+            </div>
+
+            </div> 
+            <div class="button-container1">
+                <a href="#more__phone" class="show__more__phone">Посмотреть больше</a>
+            </div> 
+        </div>
+    </section>
+
+    <section class="service">
+        <h2 class="name__service">Что мы предлагаем?</h2>
+        <div class="container">
+            <div class="main__line">
+                <div class="service__card">
+                    <p class="title__service">от 16 лет</p>
+                    <hr>
+                    <p class="text__service">целевая аудитория</p>
+                </div>
+                <div class="service__card">
+                    <p class="title__service">от 4 до 10 человек</p>
+                    <hr>
+                    <p class="text__service2">количество учеников в группе</p>
+                </div>
+                <div class="service__card">
+                    <p class="title__service">53 часа</p>
+                    <hr>
+                    <p class="text__service3">количество академических часов</p>
+                </div>               
+            <!-- </div> -->
+
+            <!-- <div class="second__line"> -->
+                <div class="service__card">
+                    <p class="title__service">формат</p>
+                    <hr>
+                    <p class="text__service">курсы проходят очно, в случае необходимости можно присоединиться онлайн</p>
+                </div>
+                <div class="service__card">
+                    <p class="title__service">интенсив</p>
+                    <hr>
+                    <p class="text__service">курсы, которые проходят в более ускоренном режиме в течение одного месяца</p>
+                </div>
+                <div class="service__card">
+                    <p class="title__service">учебный материал</p>
+                    <hr>
+                    <p class="text__service">предоставляется бумажная версия учебника во время занятия</p>
+                </div>                
+            </div>  
+        </div>
+    </section>
+
+    <section class="exam" id="Услуги">
+        <h2 class="name__exam">Гёте-экзамен</h2>
+        <p class="description">Тренинги по подготовке к экзамену Гёте для уровней A1-B2</p>
+        <div class="container__exam">
+            <div class="block__exam">
+                <div class="exam__card1">
+                    <img src="./img/form.svg" alt="Формат" class="exam__img">
+                    <p class="title__exam">Формат: очно</p>
+                    <p class="text__exam">Группа от 3 до 10 человек Начало занятий 19.09.24</p>
+                </div>
+                <div class="exam__card2">
+                    <img src="./img/post.svg" alt="План" class="exam__img">
+                    <p class="title__exam">Что Вас ждет?</p>
+                    <p class="text__exam">Вы разберете задания с Экспертом, познакомитесь с критериями и получите представление об экзаменационных техниках</p>
+                </div>
+                <div class="exam__card3">
+                    <img src="./img/price.svg" alt="Цена" class="exam__img">
+                    <p class="title__exam">Стоимость</p>
+                    <p class="text__exam">Для наших клиентов: 1200 руб. Для новых клиентов: 2000 руб.</p>
+                </div>
+            </div>
+
+            <div class="block__exam__phone">
+                <div class="exam__card__phone1">
+                    <img src="./img/form.svg" alt="Формат" class="exam__img">
+                    <p class="title__exam">Формат: очно</p>
+                    <p class="text__exam">Группа от 3 до 10 человек Начало занятий 19.09.24</p>
+                </div>
+                <div class="exam__card__phone2">
+                    <img src="./img/price.svg" alt="Цена" class="exam__img">
+                    <p class="title__exam">Стоимость</p>
+                    <p class="text__exam">Для наших клиентов: 1200 руб. Для новых клиентов: 2000 руб.</p>
+                </div>
+                <div class="exam__card__phone3">
+                    <img src="./img/post.svg" alt="План" class="exam__img">
+                    <p class="title__exam">Что Вас ждет?</p>
+                    <p class="text__exam">Вы разберете задания с Экспертом, познакомитесь с критериями и получите представление об экзаменационных техниках</p>
+                </div>
+            </div>
+
+        </div>
+        <hr class="line2">
+        <div class="container_levels">
+            <div class="block__levels">
+                <a href="запись.html" class="levels__card">
+                    <p class="title__levels">А1-А2</p>
+                    <p class="text__levels">четверг</p>
+                    <p class="time__levels">19:00-21:00</p>
+                </a>
+                <a href="запись.html" class="levels__card">
+                    <p class="title__levels">B1-B2</p>
+                    <p class="text__levels">четверг</p>
+                    <p class="time__levels">19:00-21:00</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="club">
+        <h2 class="title__club">Разговорный клуб</h2>
+        <p class="text__club">Разговорный клуб - это неформальная и легкая беседа на заданную тему. Общение происходит в дружелюбной обстновке с другими учениками. Преподаватель направляет разговор, помогая преодолеть языковой барьер и использовать новую лексику на практике.</p>
+    </section>
+
+    <section class="pass">
+        <h2 class="name__pass">Записаться на встречу</h2>
+        <div class="container">
+            <div class="container__tablet">
+                <div class="block__pass">
+                    <div class="pass__card">
+                        <h3 class="name__card__pass">1 встреча</h3>
+                        <div class="punkt__container1">
+                            <img src="./img/punkt.svg" alt="Пункт" class="punkt__img">
+                            <p class="punkt">действует 7 дней</p>
+                        </div>
+                        <div class="punkt__container2">
+                            <img src="./img/punkt.svg" alt="Пункт" class="punkt__img">
+                            <p class="punkt">от 16 лет</p>
+                        </div>
+                        <div class="punkt__container3">
+                            <img src="./img/punkt.svg" alt="Пункт" class="punkt__img">
+                            <p class="punkt">уровни: A1-C1</p>
+                        </div>
+                        <p class="price">1500 руб.</p>
+                        <a href="запись.html" class="button1">Записаться</a>
+                    </div>
+                    <div class="pass__card">
+                        <h3 class="name__card__pass">5 встреч</h3>
+                        <div class="punkt__container1">
+                            <img src="./img/punkt.svg" alt="Пункт" class="punkt__img">
+                            <p class="punkt">действует 30 дней</p>
+                        </div>
+                        <div class="punkt__container2">
+                            <img src="./img/punkt.svg" alt="Пункт" class="punkt__img">
+                            <p class="punkt">от 16 лет</p>
+                        </div>
+                        <div class="punkt__container3">
+                            <img src="./img/punkt.svg" alt="Пункт" class="punkt__img">
+                            <p class="punkt">уровни: A1-C1</p>
+                        </div>
+                        <p class="price">6000 руб.</p>
+                        <a href="запись.html" class="button1">Записаться</a>
+                    </div>
+                    <div class="pass__card">
+                        <h3 class="name__card__pass">10 встреч</h3>
+                        <div class="punkt__container1">
+                            <img src="./img/punkt.svg" alt="Пункт" class="punkt__img">
+                            <p class="punkt">действует 60 дней</p>
+                        </div>
+                        <div class="punkt__container2">
+                            <img src="./img/punkt.svg" alt="Пункт" class="punkt__img">
+                            <p class="punkt">от 16 лет</p>
+                        </div>
+                        <div class="punkt__container3">
+                            <img src="./img/punkt.svg" alt="Пункт" class="punkt__img">
+                            <p class="punkt">уровни: A1-C1</p>
+                        </div>
+                        <p class="price">10 000 руб.</p>
+                        <a href="запись.html" class="button1">Записаться</a>
+                    </div>
+                    <div class="pass__card">
+                        <h3 class="name__card__pass">20 встреч</h3>
+                        <div class="punkt__container1">
+                            <img src="./img/punkt.svg" alt="Пункт" class="punkt__img">
+                            <p class="punkt">действует 90 дней</p>
+                        </div>
+                        <div class="punkt__container2">
+                            <img src="./img/punkt.svg" alt="Пункт" class="punkt__img">
+                            <p class="punkt">от 16 лет</p>
+                        </div>
+                        <div class="punkt__container3">
+                            <img src="./img/punkt.svg" alt="Пункт" class="punkt__img">
+                            <p class="punkt">уровни: A1-C1</p>
+                        </div>
+                        <p class="price">15 000 руб.</p>
+                        <a href="запись.html" class="button1">Записаться</a>
+                    </div>
+                </div>
+                <p class="link__pass">*Для наших клиентов скидка 15%</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="teachers">
+        <h2 class="name_teachers" id="Преподаватели">Наши преподаватели</h2>
+        <div class="container__teachers">
+            <div class="first__line__teachers">
+                <div class="teachers__card">
+                    <img src="./img/teach1.png" alt="Преподаватель" class="teacher__img">
+                    <p class="title__teacher1">Кирстен Маурер</p>
+                    <hr class="line3">
+                    <p class="text__teacher">Гейдельбергский университет. Факультет современных языков</p>
+                </div>
+                <div class="teachers__card">
+                    <img src="./img/teach2.png" alt="Преподаватель" class="teacher__img">
+                    <p class="title__teacher2">Дмитрий Самойлов</p>
+                    <hr class="line3">
+                    <p class="text__teacher">Университет Майнц им. Иоганна Гутенберга. Факультет лингвистики</p>
+                </div>
+                <div class="teachers__card">
+                    <img src="./img/teach3.png" alt="Преподаватель" class="teacher__img">
+                    <p class="title__teacher3">Екатерина Колышева</p>
+                    <hr class="line3">
+                    <p class="text__teacher">МГЛУ. Институт иностранных языков имени Мориса Тореза. Факультет немецкого языка</p>
+                </div>
+                <div class="teachers__card">
+                    <img src="./img/teach4.png" alt="Преподаватель" class="teacher__img4">
+                    <p class="title__teacher4">Анастасия Складнова</p>
+                    <hr class="line3">
+                    <p class="text__teacher">МГИМО. Факультет лингвистики и межкультурной коммуникации</p>
+                </div>       
+
+                
+                <div class="teachers__card5">
+                    <img src="./img/teach5.png" alt="Преподаватель" class="teacher__img">
+                    <p class="title__teacher5">Кай Штибер</p>
+                    <hr class="line3">
+                    <p class="text__teacher">Венский университет. Факультет философии и педагогики</p>
+                </div>
+                <div class="teachers__card6">
+                    <img src="./img/teach6.png" alt="Преподаватель" class="teacher__img">
+                    <p class="title__teacher6">Йенс  Брайнер</p>
+                    <hr class="line3">
+                    <p class="text__teacher">Грацский университет имени Карла и Франца. Факультет искусств и гумантираных наук </p>
+                </div>
+                <div class="teachers__card7">
+                    <img src="./img/teach7.png" alt="Преподаватель" class="teacher__img">
+                    <p class="title__teacher7">Ольга Веригина</p>
+                    <hr class="line3">
+                    <p class="text__teacher">МГУ. Факультет иностранных языков и регионоведения</p>
+                </div>
+                <div class="teachers__card8">
+                    <img src="./img/teach8.png" alt="Преподаватель" class="teacher__img">
+                    <p class="title__teacher8">Роман Смирнов</p>
+                    <hr class="line8">
+                    <p class="text__teacher">Мюнхенский университет Людвига-Максимилиана. Факультет лингвистики и литературы</p>
+                </div>            
+            
+
+                <div class="second__line__teachers__hidden" id="more">
+                    <div class="teachers__card">
+                        <img src="./img/teach5.png" alt="Преподаватель" class="teacher__img">
+                        <p class="title__teacher5">Кай Штибер</p>
+                        <hr class="line3">
+                        <p class="text__teacher">Венский университет. Факультет философии и педагогики</p>
+                    </div>
+                    <div class="teachers__card">
+                        <img src="./img/teach6.png" alt="Преподаватель" class="teacher__img">
+                        <p class="title__teacher6">Йенс  Брайнер</p>
+                        <hr class="line3">
+                        <p class="text__teacher">Грацский университет имени Карла и Франца. Факультет искусств и гумантираных наук </p>
+                    </div>
+                    <div class="teachers__card">
+                        <img src="./img/teach7.png" alt="Преподаватель" class="teacher__img">
+                        <p class="title__teacher7">Ольга Веригина</p>
+                        <hr class="line3">
+                        <p class="text__teacher">МГУ. Факультет иностранных языков и регионоведения</p>
+                    </div>
+                    <div class="teachers__card">
+                        <img src="./img/teach8.png" alt="Преподаватель" class="teacher__img">
+                        <p class="title__teacher8">Роман Смирнов</p>
+                        <hr class="line8">
+                        <p class="text__teacher">Мюнхенский университет Людвига-Максимилиана. Факультет лингвистики и литературы</p>
+                    </div>            
+                </div>
+            </div>
+        <div class="button-container2">
+            <a href="#more" class="show-more">Посмотреть больше</a>
+        </div>   
+        </div>
+    </section>
+
+    <section class="reviews">
+        <h2 class="name__reviews" id="Отзывы">Отзывы наших учеников</h2>
+        <div class="body__reviews">
+            <div class="container__reviews swiper">
+                <div class="slider-wrapper">
+                    <div class="card__list swiper-wrapper">
+                        <div class="card__item swiper-slide">
+                            <img src="./img/stars.svg" alt="Звёзды" class="stars__img">
+                            <p class="text__reviews">Отличное место для изучения немецкого языка. Очень комфортная атмосфера, доброжелательные и позитивные преподаватели. Методы обучения разные, что даёт лучше усваивать материал. Спасибо большое за такое место.</p>
+                            <p class="author__reviews">Анна Ф.</p>
+                        </div>
+
+                        <div class="card__item swiper-slide">
+                            <img src="./img/stars.svg" alt="Звёзды" class="stars__img">
+                            <p class="text__reviews">Уже не первый раз прохожу очный курс. Радует возможность офлайн-занятий на уровне С (больше их в Москве сейчас нигде нет). Очень понравилось заниматься с Ольгой — создает очень вдохновляющую атмосферу и делится своей любовью к языку.</p>
+                            <p class="author__reviews">Оксана М.</p>
+                        </div>
+
+                        <div class="card__item swiper-slide">
+                            <img src="./img/stars.svg" alt="Звёзды" class="stars__img">
+                            <p class="text__reviews">Прекрасное место для изучения немецкого языка. Очень приятная атмосфера . За короткое время подготовилась к экзамену B1. Преподаватель Екатерина. Очень ею довольна, прекрасный педагог. Буду продолжать заниматься.</p>
+                            <p class="author__reviews">Мария Л.</p>
+                        </div>
+
+                        <div class="card__item swiper-slide">
+                            <img src="./img/stars.svg" alt="Звёзды" class="stars__img">
+                            <p class="text__reviews">Хорошее место для изучения немецкого. Современные методы, ориентированные на активное практическое использование языка. Для интенсивно работающего человека темп обучения на этих курсах очень активный, но можно приспособиться.</p>
+                            <p class="author__reviews">Ольга П.</p>
+                        </div>
+
+                        <div class="card__item swiper-slide">
+                            <img src="./img/stars.svg" alt="Звёзды" class="stars__img">
+                            <p class="text__reviews">Самое лучшее место для изучения немецкого языка очно и онлайн. Проходил обучение осенью в очной группе А2. Только положительные впечатления от организации, обучения, общения, экзамена! Всем советую учиться только здесь!</p>
+                            <p class="author__reviews">Егор И.</p>
+                        </div>
+                    </div>
+
+                    <div class="swiper-pagination"></div>
+                    <div class="swiper-button-prev"></div>
+                    <div class="swiper-button-next"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="О нас">
+        <h2 class="title__about">О нас</h2>
+        <div class="block__text__about">
+            <p>Deutsche Academie предлагает курсы по изучению немецкого языка. Наша команда состоит из опытных преподавателей, которые стремятся создать комфортную и дружественную обстановку для всех учеников. С нами Вы сможете развить свои навыки и достичь высокого уровня владения немецким языком. Курсы рассчитаны на слушателей с 16 лет с любым уровнем языковой подготовки. Также мы предлагаем подгтовку к Гёте-экзамену и разговорный клуб, который поможет преодолеть языковой барьер и даст возможность общаться в свободной среде с единомышленниками.</p>
+            <a href="запись.html" class="button2">Записаться</a>
+        </div>
+    </section>
+
+    <section class="contacts">
+        <h2 class="name__contacts" id="Контакты">Контакты</h2>
+        <div class="container">
+            <div class="block__contacts">
+                <div class="right__block">
+                    <p class="text__contacts"><span class="highlighted">Номер телефона:</span>+7 (915) 573-16-20</p>
+                    <p class="text__contacts"><span class="highlighted">Почта:</span>office_da@mail.ru</p>
+                    <p class="text__contacts"><span class="highlighted">Адрес:</span>г. Москва, м. Третьяковская, ул. Большая Ордынка, 14</p>
+                    <p class="text__contacts"><span class="highlighted">Время работы:</span>ежедневно с 10:00 до 22:00</p>
+                </div>
+                <div class="left__block">
+                    <form action="#"> <!--action определяет адрес, куда отправляются данные после нажатия на кнопку отправки -->
+                        <div class="input__box">
+                            <input type="name" placeholder="Ваше имя" required/> <!-- required указывает, что поле обязательно для заполнения -->
+                        </div>
+                        <div class="input__box">
+                            <input type="tel" placeholder="Ваш телефон" required/> <!-- placeholder используется для добавления подсказки в поле ввода, которая исчезает -->
+                        </div>
+                        <div class="input__box">
+                            <input type="mail" placeholder="Ваша почта" required/>
+                        </div>
+                        <div class="input__box">
+                            <textarea id="message" name="message" rows="3" placeholder="Ваше сообщение" required></textarea>
+                        </div>
+                        <button type="submit" class="button3">Отправить сообщение</button> <!-- submit, которая инициирует отправку данных формы на указанный в атрибуте action адрес -->
+                    </form>
+                </div>
+            </div>  
+        </div>
+    </section>
+   </main>
+</body>
+<footer>
+    <section class="footer">
+        <div class="container">
+            <div class="right">
+                <div class="name__logo">
+                    <h2 class="name__footer">Deutsche Akademie</h2>
+                    <img src="./img/logo2.svg" alt="Логотип" class="logo2__img">
+                </div>
+                <div class="social__icons">
+                    <img src="./img/tg.svg" alt="Телеграм" class="tg__img">
+                    <img src="./img/vk.svg" alt="ВК" class="vk__img">
+                    <img src="./img/wh.svg" alt="Вотсап" class="whatsapp__img">
+                </div>
+            </div>
+            
+            <nav class="footer__nav">
+                <ul class="footer__list">
+                    <li><a class="footer__link" href="#Главная">Главная</a></li>
+                    <li><a class="footer__link" href="#Курсы">Курсы</a></li>
+                    <li><a class="footer__link" href="#Услуги">Услуги</a></li>
+                    <li><a class="footer__link" href="#О нас">О нас</a></li>
+                    <li><a class="footer__link" href="#Контакты">Прочее</a></li>
+                </ul>
+            </nav>
+
+            <div class="phone">
+                <div class="name__logo__phone">
+                    <h2 class="name__footer__phone">Deutsche Akademie</h2>
+                    <img src="./img/logo2.svg" alt="Логотип" class="logo2__img">
+                </div>
+                <div class="social__icons__phone">
+                    <img src="./img/tg.svg" alt="Телеграм" class="tg__img">
+                    <img src="./img/vk.svg" alt="ВК" class="vk__img">
+                    <img src="./img/wh.svg" alt="Вотсап" class="whatsapp__img">
+                </div>
+                <nav class="footer__nav__phone">
+                    <ul class="footer__list__phone">
+                        <li><a class="footer__link__phone" href="#Главная">Главная</a></li>
+                        <li><a class="footer__link__phone" href="#Курсы">Курсы</a></li>
+                        <li><a class="footer__link__phone" href="#Услуги">Услуги</a></li>  
+                        <li><a class="footer__link__phone" href="#О нас">О нас</a></li>  
+                        <li><a class="footer__link__phone" href="#Контакты">Прочее</a></li>    
+                    </ul> 
+                </nav>  
+            </div>
+        </div>
+    </section>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script> <!-- Подключение JavaScript Swiper -->
+<script src="анимация.js"></script>
+</html>
+

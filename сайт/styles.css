@@ -1,0 +1,3128 @@
+/* Устанавливаем box-sizing для всех элементов */
+* {
+    box-sizing: border-box; /* Учитывает padding и border в общей ширине и высоте элемента */
+}
+
+
+body {
+    font-family: "Montserrat", sans-serif;
+    background-color: #181717;
+    color: #fff;
+    margin: 0;
+    padding: 0;
+    font-weight: 400;
+    overflow-x: hidden; /* Скрываем горизонтальную прокрутку */
+}  
+
+p {
+    font-weight: 400;
+}
+
+a {
+    color: #fff;
+    text-decoration: none; /* без подчеркивания */
+    font-size: 18px;
+    letter-spacing: 2px;
+    font-weight: normal;
+}
+
+ul {
+    list-style: none;
+    margin: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    margin: 0;
+}
+
+h2 {
+    font-size: 54px;
+    letter-spacing: 0.07em;
+}
+
+h3 {
+    font-size: 24px;
+}
+
+img {
+    max-width: 100%;
+}
+
+.container {
+    max-width: 1380px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 15px;
+}
+
+/* Шапка */
+
+.header {
+    padding: 30px 0;
+    background: rgba(0, 0, 0, 0.8); 
+}
+
+.menu {
+    display: none;
+}
+
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header__nav {  /* Правила внутри .header__nav (вложенность) */
+    .header {
+    padding: 35px 0;
+    background: rgba(0, 0, 0, 0.8); 
+}
+
+.menu {
+    display: none;
+}
+
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header__nav {
+    display: flex;
+}
+
+.header__list {
+    display: flex;
+    gap: 32px;
+    white-space: nowrap;  /*предотвращает перенос строк*/
+    
+}
+
+.header__link:hover {
+    color: #F7DF06;
+}
+
+}
+
+/* Главная */
+
+.welcome {
+
+    /* box-sizing: border-box; */
+    min-height: 100vh; /*высоты окна браузера*/
+    position: relative;
+    z-index: -10;
+    margin-top: -94px;
+    padding: 250px 0;
+    background-image: url("./img/home.png");
+    background-repeat: no-repeat; /*Запрещает повторение фонового изображения*/
+    background-size: cover; /*Полностью заполняет область элемента*/
+    background-position: center;
+}
+
+.welcome__text {
+    max-width: 538px;
+    margin-top: 160px; 
+}
+
+.welcome__title {
+    color: rgb(0, 0, 0);
+    font-family: Jost;
+    font-size: 110px;
+    font-weight: 700;
+    line-height: 110%;
+    letter-spacing: -2px;
+}
+
+.welcome__subtitle {
+    color: rgb(0, 0, 0);
+    font-size: 36px;
+    font-weight: normal;
+    letter-spacing: 0.1em;
+    margin-top: 20px;
+}
+
+@media (max-width: 1000px) {
+    .header__link {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 864px) {
+    .header__link {
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 840px) {
+    .header__link {
+        font-size: 11px;
+    }
+}
+
+
+/* Курсы */
+
+.show__more__phone {
+    display: none;
+}
+
+.name {
+    margin-top: 100px;
+    text-align: center;
+}
+
+
+.courses .container__block__cards {
+    display: flex;
+    flex-wrap: wrap; /*Разрешает перенос элементов на новую строку*/
+    justify-content: center; 
+    gap: 90px 130px; /* расстояние между карточками */
+    margin: 80px 0 0 0; 
+    padding: 0; 
+}
+
+.hidden__cards {
+    display: none;
+}
+
+
+.desktop {
+    width: 220px;
+    text-align: center;
+}
+
+.courses__card__yellow1 {
+    width: 230px;
+    text-align: center;   
+}
+
+.courses__card__yellow2 {
+    width: 230px;
+    text-align: center;   
+}
+
+
+.title {
+    color: rgb(255, 255, 255);
+    font-family: Jost;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 155%;
+    letter-spacing: 1%;
+    margin-top: -12px;
+}
+
+.intensiv {
+    color: rgb(247, 223, 6);
+    font-family: Jost;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 155%;
+    letter-spacing: 1%;
+    margin-top: -15px;
+}
+
+.price__courses {
+    color: rgb(247, 223, 6);
+    font-family: Jost;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 155%;
+    letter-spacing: 1%;
+    margin-top: -10px;
+}
+
+.price__yellow {
+    color: rgb(247, 223, 6);
+    font-family: Jost;
+    font-size: 16.32px;
+    font-weight: 400;
+    line-height: 155%;
+    letter-spacing: 1%;
+    margin-top: -15px;
+}
+
+
+.desktop:hover {
+    transform: scale(1.05); /* Увеличение карточки на 5% */
+}
+
+.courses__img1, .courses__img2, .courses__img3 .courses__img4 .courses__img5 .courses__img6 .courses__img7 .courses__img8 .courses__img9 .courses__img10 {
+    transition: transform 0.2s; /* Плавный переход для изображения */
+}
+
+.desktop:hover .courses__img1,
+.desktop:hover .courses__img2,
+.desktop:hover .courses__img3,
+.desktop:hover .courses__img4,
+.desktop:hover .courses__img5,
+.desktop:hover .courses__img6,
+.desktop:hover .courses__img7,
+.desktop:hover .courses__img8,
+.desktop:hover .courses__img9,
+.desktop:hover .courses__img10 {
+    transform: scale(1.1); /* Увеличение изображения на 10% */
+}
+
+.title, .price__courses {
+    transition: transform 0.2s; /* Плавный переход для текста */
+}
+
+.desktop:hover .title,
+.desktop:hover .price__courses {
+    transform: scale(1.05); /* Увеличение текста на 5% */
+}
+
+.courses__card__yellow1:hover {
+    transform: scale(1.05);  
+}
+
+.courses__card__yellow2:hover {
+    transform: scale(1.05);  
+}
+
+.courses__img11, .courses__img12 {
+    transition: transform 0.2s;
+}
+
+.courses__card__yellow1:hover .courses__img11,
+.courses__card__yellow2:hover .courses__img12 {
+    transform: scale(1.05);
+}
+
+.intensiv, .price__yellow {
+    transition: transform 0.2s; /* Плавный переход для текста */
+}
+
+.courses__card__yellow1:hover .intensiv,
+.courses__card__yellow2:hover .price__yellow
+.courses__card__yellow2:hover .title {
+    transform: scale(1.05); /* Увеличение текста на 5% */
+}
+
+
+/* Услуги */
+
+
+.name__service {
+    margin-top: 200px;
+    text-align: center;
+}
+
+.main__line {
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: center; 
+    gap: 100px 150px; 
+    margin: 80px 0 0 0; 
+    padding: 0; 
+}
+
+.service__card {
+    width: 350px;
+    text-align: center;
+}
+
+.service__card:hover {
+    color:  #F7DF06; 
+}
+
+.service__card:hover hr {
+    background-color: #F7DF06;
+}
+
+.title__service {
+    font-size: 32px;
+    margin-bottom: 0;
+    font-weight: 400;
+}
+
+hr {
+    margin-top: 15px;
+    margin-bottom: 0;
+    border: none;  /* Убираем стандартную рамку браузера */
+    height: 2px;          
+    background-color: rgba(255, 255, 255, 0.7);
+}
+
+.text__service, .text__service2, .text__service3 {
+    font-size: 20px;
+    line-height: 155%;
+    font-weight: 400;
+}
+
+
+/* Гёте-экзамен */
+
+.name__exam {
+    margin-top: 200px;
+    text-align: center;
+}
+
+.description {
+    margin-top: 60px;
+    margin-bottom: 0;
+    font-size: 32px;
+    text-align: center;    
+}
+
+.container__exam {
+    max-width: 1208px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 15px;
+}
+
+.block__exam {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 80px;
+    flex-wrap: wrap;
+    gap: 10px; 
+}
+
+.exam__card1 {
+    width: 269px;
+    text-align: center;
+}
+
+.exam__card2 {
+    width: 412px;
+    text-align: center;
+}
+
+.exam__card3 {
+    width: 327px;
+    text-align: center;
+}
+
+.exam__img {
+    margin-top: 0px;
+    margin-bottom: 0;
+}
+
+.title__exam {
+    margin-top: 16px;
+    margin-bottom: 0;
+    font-size: 28px;
+}
+
+.text__exam {
+    margin-top: 30px;
+    margin-bottom: 0;
+    font-size: 20px;
+    line-height: 160%;
+}
+
+.block__exam__phone {
+    display: none;
+}
+
+.container_levels {
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 15px;
+}
+
+.line2 {
+    margin-top: 75px;
+    margin-bottom: 0;
+    border: none;  /* Убираем стандартную рамку браузера */
+    width: 942px;
+    height: 3px;          
+    background-color: rgba(255, 255, 255, 0.7);
+}
+
+.block__levels {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.levels__card {
+    width: 230px;
+    text-align: center;
+}
+
+.levels__card:hover {
+    transform: scale(1.07);
+}
+
+.title__levels, .text__levels, .time__levels {
+    transition: transform 0.2s;
+}
+
+.left__card:hover .title__levels,
+.left__card:hover .text__levels,
+.left__card:hover .time__levels {
+    transform: scale(1.07);
+}
+
+.title__levels {
+    color: rgb(247, 223, 6);
+    font-family: Jost;
+    font-size: 80px;
+    letter-spacing: 7%;
+    margin-top: 60px;
+    margin-bottom: 0;
+}
+
+.text__levels {
+    font-family: Jost;
+    font-size: 25px;
+    letter-spacing: 0.07em;
+    margin-top: 1px;
+    text-align: center;
+    margin-bottom: 0;
+}
+
+.time__levels {
+    font-family: Jost;
+    font-size: 25px;
+    letter-spacing: 0.07em;
+    margin-top: 1px;
+    text-align: center;
+    margin-bottom: 0;
+}
+
+@media (max-width: 1080px) {
+    .line2 {
+        width: 700px;
+    }
+
+
+    .container__exam {
+        max-width: 1000px;
+        margin-left: auto;
+        margin-right: auto;
+        padding: 0 15px;
+    }
+
+    .exam__card1 {
+        width: 220px;
+    }
+    
+    .exam__card2 {
+        width: 380px;
+    }
+    
+    .exam__card3 {
+        width: 290px;
+    }
+    
+    .title__exam {
+        margin-bottom: 0;
+        font-size: 26px;
+    }
+    
+    .text__exam {
+        font-size: 18px;
+        line-height: 160%;
+    }
+}
+
+@media (max-width: 968px) {
+
+    .exam__card1 {
+        width: 180px;
+    }
+    
+    .exam__card2 {
+        width: 340px;
+    }
+    
+    .exam__card3 {
+        width: 260px;
+    }
+    
+    .title__exam {
+        font-size: 24px;
+    }
+    
+    .text__exam {
+        font-size: 16px;
+        line-height: 160%;
+    }
+}
+
+@media (max-width: 850px) {
+
+    .exam__card1 {
+        width: 160px;
+    }
+    
+    .exam__card2 {
+        width: 300px;
+    }
+    
+    .exam__card3 {
+        width: 220px;
+    }
+    
+    .title__exam {
+        font-size: 22px;
+    }
+    
+    .text__exam {
+        font-size: 14px;
+    }
+}
+
+
+/* Разговорный клуб */
+
+.club {
+    box-sizing: border-box;
+    min-height: 100vh;
+    position: relative;
+    margin-top: 200px;
+    background-image: url(./img/club.png);
+    background-position: center;
+    background-size: cover;
+    text-align: center;
+    padding: 100px 0;
+}
+
+
+.text__club {
+    width: 940px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 700px;
+    backdrop-filter: blur(4px);
+    background: rgba(24, 23, 23, 0.78);
+    padding: 50px 50px;
+    font-family: Jost;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1.6;    
+}
+
+@media (max-width: 1020px) {
+    
+    .text__club {
+        width: 800px;
+        margin-left: auto;
+        margin-right: auto;
+        margin-top: 700px;
+        padding: 30px;
+        font-size: 18px;  
+    }
+    
+}
+
+@media (max-width: 864px) {
+    
+    .text__club {
+        width: 750px;
+        margin-left: auto;
+        margin-right: auto;
+        margin-top: 700px;
+        padding: 30px;
+        font-size: 18px;  
+    }
+    
+}
+
+
+/* Запись в разговорный клуб */
+
+
+.container__tablet {
+    max-width: 1380px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 15px;
+}
+
+.name__pass {
+    margin-top: 100px;
+    text-align: center;
+}
+
+.block__pass {
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: center; 
+    gap: 40px 50px; 
+    margin: 60px 0 0 0; 
+    padding: 0; 
+}
+
+.pass__card {
+    width: 291px;
+    height: 454px;
+    text-align: center;
+    box-sizing: border-box;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(4px);
+    background: rgba(217, 217, 217, 0.16);
+}
+
+.name__card__pass {
+    margin-top: 55px;
+    margin-bottom: 0;
+}
+
+.punkt__container1 {
+    display: flex;
+    margin-left: 54px;
+    margin-top: 20px;
+    margin-bottom: 0;
+}
+
+.punkt__img {
+    width: auto;
+    height: auto;
+    margin-right: 7px;
+}
+
+.punkt {
+    font-size: 18px;
+}
+
+.punkt__container2 {
+    display: flex;
+    margin-left: 54px;
+    margin-top: -15px;
+    margin-bottom: 0;
+}
+
+.punkt__container3 {
+    display: flex;
+    margin-left: 54px;
+    margin-top: -15px;
+    margin-bottom: 0;
+}
+
+.price {
+    margin-top: 20px;
+    color: rgb(247, 223, 6);
+    font-size: 32px;
+}
+
+.button1 {
+    margin-top: 5px;
+    display: inline-block; /*Делает элемент встроенным блочным элементом (поддерживает установку ширины, высоты и т.д.)*/
+    padding: 16px 32px;
+    color: white; 
+    box-sizing: border-box;
+    border: 1.5px solid rgba(255, 255, 255, 0.3);
+}
+
+.button1:hover {
+    border: 1.5px solid rgb(247, 223, 6);
+}
+
+.link__pass {
+    font-size: 18px;
+    margin-top: 60px;
+    margin-bottom: 0;
+}
+
+
+/* Преподаватели */
+
+
+/* .block__exam__phone {
+    display: none;
+} */
+
+.name_teachers {
+    margin-top: 200px;
+    text-align: center;
+}
+
+.container__teachers {
+    max-width: 1300px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 15px;
+}
+
+.first__line__teachers {
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: center; 
+    gap: 90px 110px; /* расстояние между карточками */
+    margin: 80px 0 0 0; 
+    padding: 0; 
+}
+
+.teachers__card, .teachers__card5, .teachers__card6, .teachers__card7, .teachers__card8 {
+    width: 235px;
+    text-align: center;
+    position: relative;
+}
+
+.title__teacher1, .title__teacher2, .title__teacher3, .title__teacher4, .title__teacher5, .title__teacher6, .title__teacher7, .title__teacher8 {
+    max-width: 94px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 25px;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 1.3em;
+}
+
+.line3 {
+    max-width: 204px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 15px;
+    margin-bottom: 0;
+    border: none;  /* Убираем стандартную рамку браузера */
+    height: 2px;          
+    background-color: rgba(255, 255, 255, 0.7);
+}
+
+.text__teacher {
+    margin-top: 15px;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.3rem;
+}
+
+
+.second__line__teachers__hidden {
+   display: none;
+}  
+
+
+.show-more {
+    display: none;
+}
+
+.show-more:hover {
+    border: 1.5px solid rgb(247, 223, 6);
+}
+
+/* Отзывы */
+
+.container__reviews {
+    width: 1468px; 
+    height: 300px; 
+}
+
+.swiper-wrapper {
+    display: flex; 
+}
+
+.name__reviews {
+    margin-top: 200px;
+    text-align: center;
+}
+
+.body__reviews {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container__reviews {
+    height: 500px;
+}
+
+.slider-wrapper {
+    overflow: hidden;
+    max-width: 1400px;
+    margin: 0 80px;
+}
+
+.card__list {
+    cursor: pointer;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+    color: white; 
+    transition: transform 0.2s;
+}
+
+.swiper-button-next:hover,
+.swiper-button-prev:hover {
+    transform: scale(1.2);
+}
+
+.card__item {
+    margin-top: 80px;
+    user-select: none; /*Элемент не позволяет пользователю выбирать текст или другие элементы внутри элемента*/
+    min-width: 352px;
+    padding: 50px 30px;
+    height: 350px;
+    box-sizing: border-box;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    backdrop-filter: blur(4px);
+    background: rgba(103, 103, 103, 0.7);
+    flex-direction: column; /*Элемент превращается в гибкий контейнер, в котором элементы располагаются в одну колонну*/
+    align-items: center;
+    justify-content: center;
+}
+
+.text__reviews {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.4rem;
+}
+
+.author__reviews {
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 30px;
+}
+
+.slider-wrapper .swiper-pagination-bullet {
+    background-color: #fff;
+    height: 15px;
+    width: 15px;
+}
+
+@media (max-width: 1500px){
+    .card__item {
+        height: 380px;
+    }
+
+    .container__reviews {
+        height: 550px;
+    }
+}
+
+@media (max-width: 1300px){
+    .card__item {
+        height: 420px;
+    }
+}
+
+@media (max-width: 960px){
+    .card__item {
+        height: 380px;
+    }
+
+    .container__reviews {
+        height: 530px;
+    }
+
+    .text__reviews {
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 1.4rem;
+    }
+    
+    .author__reviews {
+        font-size: 16px;
+        font-weight: 600;
+        margin-top: 30px;
+    }
+    
+}
+
+@media (max-width: 768px){
+
+    .name__reviews {
+        margin-top: 120px;
+    }
+
+    .card__item {
+        margin-top: 40px;
+    }
+
+    .container__reviews {
+        height: 490px;
+    } 
+
+    .swiper-button-next,
+    .swiper-button-prev {
+        display: none;
+    }
+}
+
+
+
+/*  О нас*/
+
+.about {
+    box-sizing: border-box;
+    min-height: 100vh;
+    position: relative;
+    margin-top: 200px;
+    background-image: url(./img/about.png);
+    background-position: center;
+    background-size: cover;
+    text-align: center;
+    padding: 100px 0;
+}
+
+.block__text__about {
+    width: 940px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 500px;
+    backdrop-filter: blur(4px);
+    background: rgba(24, 23, 23, 0.78);
+    padding: 50px 50px;
+    font-family: Jost;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1.6;    
+}
+
+.button2 {
+    box-sizing: border-box;
+    border: 2px solid rgb(255, 255, 255);
+    display: inline-block;
+    padding: 16px 40px;
+    font-size: 20px;
+    font-weight: 600;
+    border-width: 2px;  
+    color: white; 
+    box-sizing: border-box;
+    border: 2px solid rgba(255, 255, 255); 
+    font-family: Montserrat;
+    margin-top: 20px; /* Отступ сверху для кнопки */
+    background: none; 
+}
+
+.button2:hover {
+    border: 2px solid rgb(247, 223, 6);
+}
+
+@media (max-width: 1024px){
+
+    .block__text__about {
+        width: 800px;
+        margin-left: auto;
+        margin-right: auto;
+        margin-top: 500px;
+        padding: 50px 50px;
+        font-size: 20px;
+        font-weight: 400;
+        line-height: 1.6;    
+    }
+}
+
+@media (max-width: 880px){
+
+    .block__text__about {
+        width: 680px;
+        margin-left: auto;
+        margin-right: auto;
+        margin-top: 500px;
+        padding: 50px 50px;
+        font-size: 20px;
+        font-weight: 400;
+        line-height: 1.6;    
+    }
+}
+
+
+/* Контакты */
+
+.name__contacts {
+    margin-top: 100px;
+    margin-bottom: 0;
+    text-align: center;
+}
+
+.block__contacts {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 80px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.text__contacts {
+    font-size: 20px;
+    line-height: 3.3rem;
+}
+
+.highlighted {
+    font-weight: 600;
+    margin-right: 7px;
+}
+
+/* * {
+    box-sizing: border-box;
+} */
+
+.left__block {
+    margin-top: -5px;
+    width: 514px;
+}
+
+.left__block .input__box {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    margin-top: 35px;
+}
+
+.input__box input {
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.16);
+    border: none;
+    outline: none; /*удаление внешнего контура*/
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    font-size: 20px;
+    color: rgba(255, 255, 255, 0.4);
+    letter-spacing: 0.07em;
+    font-family: Jost;
+    padding: 16px 0 16px 20px;
+}
+
+.input__box input {
+    color: #fff;
+}
+
+.left__block .button3{
+    background-color:  #181717;
+    margin-top: 35px;
+    display: inline-block;
+    font-family: Montserrat;
+    font-size: 20px;
+    font-weight: 600;
+    padding: 28px 80px;
+    color: white; 
+    box-sizing: border-box;
+    border: 1.5px solid rgba(255, 255, 255, 0.7);
+}
+
+.button3:hover {
+    border: 1.5px solid rgb(247, 223, 6);
+}
+
+/* Общие стили для всех полей ввода */
+.input__box input, .input__box textarea {
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.16);
+    border: none;
+    outline: none;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    font-size: 20px;
+    color: #fff;
+    letter-spacing: 0.07em;
+    font-family: Jost;
+    padding: 16px 0 16px 20px;
+    resize: vertical; /* Разрешаем изменение высоты */
+    overflow-y: auto; /* Показываем скроллбар при необходимости */
+}
+
+/* Стиль для текстового сообщения */
+#message {
+    min-height: 80px; /* Устанавливаем минимальную высоту */
+    max-height: 200px; /* Ограничиваем максимальную высоту */
+}
+
+
+
+/* Футер */
+
+.footer {
+    margin-top: 200px;
+    padding: 25px 0;
+    background: rgb(99, 99, 99); 
+}
+
+.footer .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.name__logo {
+    display: flex; /* Используем flexbox для размещения названия и логотипа в строку */
+    align-items: center; /* Центрируем элементы по вертикали */
+    gap: 5px;
+}
+
+.name__footer {
+    font-family: Jost;
+    font-size: 32px;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+}
+
+.social__icons {
+    display: flex; 
+    gap: 10px; 
+    margin-top: 5px;
+}
+
+.footer__list {
+    display: flex;
+    gap: 50px;
+    white-space: nowrap;
+}
+
+.footer__link {
+    font-size: 18px;
+}
+
+.footer__link:hover {
+    color: #F7DF06;
+} 
+    
+.phone {
+    display: none;
+}
+
+
+@media (max-width: 1020px) {
+    .footer__list {
+        display: flex;
+        gap: 30px;
+        white-space: nowrap;
+    }
+    
+    .footer__link {
+        font-size: 16px;
+    }
+
+    .name__footer {
+        font-size: 30px;
+    }
+    
+    .logo2__img {
+        width: 45px;
+        height: auto;
+    }
+}
+
+@media (max-width: 890px) {
+    .footer__list {
+        display: flex;
+        gap: 20px;
+        white-space: nowrap;
+    }
+    
+    .footer__link {
+        font-size: 14px;
+    }
+
+    .name__footer {
+        font-size: 28px;
+    }
+    
+    .logo2__img {
+        width: 40px;
+        height: auto;
+    }
+}
+
+@media (max-width: 890px) {
+
+    .name__footer {
+        font-size: 26px;
+    }
+    
+    .logo2__img {
+        width: 35px;
+        height: auto;
+    }
+}
+
+
+
+@media (max-width: 768px) {
+
+    .body {
+        overflow-x: hidden; /* Скрываем горизонтальную прокрутку */
+    }
+
+    * {
+        box-sizing: border-box;
+    }
+    .container {
+        max-width: 728px;
+        margin-left: auto;
+        margin-right: auto;
+        padding: 0 15px;
+    }
+
+    a {
+        font-size: 10px;
+        font-weight: 400;
+        letter-spacing: 0.1em;    
+    }
+
+    h2 {
+        font-size: 28px;
+        font-weight: 600;
+    }
+    
+
+    /* Главная */
+
+    .header__logo {
+        width: 33px; 
+        height: auto;
+    }
+
+    .header__list {
+        display: flex;
+        gap: 18px;
+    }
+
+    .welcome {
+        min-height: 452px;
+    }
+
+    .welcome__text {
+        margin-top: 150px; 
+    }
+
+    .welcome__title {
+        font-size: 64px;
+    }
+
+    .welcome__subtitle {
+        font-size: 20px;
+    }
+
+    /* Курсы */
+
+    .name {
+        margin-top: 60px;
+    }
+
+    .courses .container__block__cards {
+        display: flex;
+        flex-wrap: wrap; 
+        justify-content: center; 
+        gap: 45px 78px; /* расстояние между карточками */
+        margin: 40px 0 0 0; 
+        padding: 0; 
+    }
+
+    .hidden__cards {
+        display: none;
+    }
+
+    .desktop {
+        width: 110px;
+        text-align: center;
+    }
+    
+    .courses__card__yellow1 {
+        width: 120px;
+        text-align: center;   
+    }
+    
+    .courses__card__yellow2 {
+        width: 120px;
+        text-align: center;   
+    }
+       
+    .courses__img {
+        width: 90%;
+        height: auto;
+    }
+
+    .courses__img1 {
+        width: 86.72px;
+        height: 62.4;
+        text-align: center;
+        overflow: hidden; 
+    }
+
+    .courses__img2 {
+        width: 94.65px;
+        height: 62.4px;
+        text-align: center;
+        overflow: hidden; 
+    }
+
+    .courses__img3 {
+        width: 79.85px;
+        height: 62.4px;
+        text-align: center;
+        overflow: hidden; 
+    }
+
+    .courses__img4 {
+        width: 87.78px;
+        height: 62.4px;
+        text-align: center;
+        overflow: hidden; 
+    }
+
+    .courses__img5 {
+        width: 91.48px;
+        height: 62.4px;
+        text-align: center;
+        overflow: hidden; 
+    }
+
+    .courses__img6 {
+        width: 86.72px;
+        height: 62.4;
+        text-align: center;
+        overflow: hidden; 
+    }
+
+    .courses__img7 {
+        width: 94.65px;
+        height: 62.4px;
+        text-align: center;
+        overflow: hidden; 
+    }
+
+    .courses__img8 {
+        width: 79.85px;
+        height: 62.4px;
+        text-align: center;
+        overflow: hidden; 
+    }
+
+    .courses__img9 {
+        width: 87.78px;
+        height: 62.4px;
+        text-align: center;
+        overflow: hidden; 
+    }
+
+    .courses__img10 {
+        width: 91.48px;
+        height: 62.4px;
+        text-align: center;
+        overflow: hidden; 
+    }
+
+    .courses__img11 {
+        width: 80.37px;
+        height: 62.4px;
+        text-align: center;
+        overflow: hidden; /* Скрывает часть изображения, если оно выходит за пределы карточки */
+    }
+
+    .courses__img12 {
+        width: 92.01px;
+        height: 62.4px;
+        text-align: center;
+        overflow: hidden; 
+    }
+    
+    .title {
+        font-size: 9px;
+        margin-top: -5px;
+    }
+    
+    .intensiv {
+        font-size: 9px;
+        margin-top: -8px;
+    }
+    
+    .price__courses {
+        font-size: 9px;
+        margin-top: -7px;
+    }
+    
+    .price__yellow {
+        font-size: 9px;
+        margin-top: -8px;
+    }
+
+    /* Услуги */
+
+    .name__service {
+        margin-top: 120px;
+    }
+
+    .main__line {
+        display: flex;
+        flex-wrap: wrap; 
+        justify-content: center; 
+        gap: 35px 60px; 
+        margin: 40px 0 0 0; 
+        padding: 0;
+    }
+
+    .service__card {
+        width: 190px;
+    }
+
+    .title__service {
+        font-size: 18px;
+    }
+
+    hr {
+        margin-top: 10px;
+    }
+
+    .text__service, .text__service2, .text__service3  {
+        font-size: 12px;
+    }
+
+    /* Гёте-экзамен */
+
+    .name__exam {
+        margin-top: 120px;
+    }
+
+    .description {
+        margin-top: 35px;
+        font-size: 18px;   
+    }
+
+    .container__exam {
+        max-width: 667px;
+        margin-left: auto;
+        margin-right: auto;
+        padding: 0 15px;
+    }
+
+    .block__exam {
+        margin-top: 40px;
+        display: flex;
+        justify-content: center;
+        margin-top: 40px;
+        flex-wrap: wrap;
+    }
+
+    .exam__card1 {
+        width: 145px;
+    }
+
+    .exam__card2 {
+        width: 210px;
+    }
+
+    .exam__card3 {
+        width: 180px;
+    }
+
+    .title__exam {
+        margin-top: 10px;
+        font-size: 16px;
+    }
+
+    .text__exam {
+        margin-top: 15px;
+        font-size: 11px;
+        line-height: 1.6;
+    }
+
+    .container_levels {
+        max-width: 328px;
+        margin-left: auto;
+        margin-right: auto;
+        padding: 0 15px;
+    }
+
+    .line2 {
+        margin-top: 40px;
+        width: 550px;
+    }
+
+    .levels__card {
+        width: 128px;
+        text-align: center;
+    }
+
+    .title__levels {
+        font-size: 45px;
+        margin-top: 30px;
+    }
+
+    .text__levels {
+        font-size: 14px;
+        margin-top: 1px;
+    }
+
+    .time__levels {
+        font-size: 14px;
+    }
+
+    /* Разговорный клуб */
+
+    .club {
+        box-sizing: border-box;
+        background-image: url(./img/club2.png);
+        margin-top: 120px;
+        padding: 60px 0;
+    }
+
+    .text__club {
+        width: 600px;
+        margin-top: 650px;
+        padding: 15px 25px;
+        font-size: 16px;  
+    }
+
+
+    /* Запись в разговорный клуб */
+
+    .container__tablet {
+        max-width: 520px;
+        margin-left: auto;
+        margin-right: auto;
+        padding: 0 15px;
+    }
+
+    .name__pass {
+        margin-top: 60px;
+    }
+
+    .block__pass {
+        margin-top: 40px;
+        flex-wrap: wrap;
+        gap: 40px 110px;
+    }
+
+    .pass__card {
+        width: 187px;
+        height: 290px;
+    }
+
+    .name__card__pass {
+        margin-top: 35px;
+        font-size: 14px;
+        font-weight: 700;
+    }
+
+    .punkt__container1 {
+        margin-left: 28px;
+        margin-top: 15px;
+        margin-bottom: 0;
+    }
+
+    .punkt__img {
+        width: auto;
+        height: auto;
+        margin-right: 0px;
+    }
+
+    .punkt {
+        font-size: 12px;
+    }
+
+    .punkt__container2 {
+        margin-left: 28px;
+        margin-top: -15px;
+        margin-bottom: 0;
+    }
+
+    .punkt__container3 {
+        margin-left: 28px;
+        margin-top: -15px;
+        margin-bottom: 0;
+    }
+
+    .price {
+        margin-top: 20px;
+        font-size: 18px;
+        font-weight: 500;
+    }
+
+    .button1 {
+        margin-top: 5px;
+        display: inline-block;
+        padding: 12px 32px;
+        font-size: 10px;
+    }
+
+    .link__pass {
+        font-size: 12px;
+        margin-top: 40px;
+    }
+
+    /* Преподаватели */
+
+    .name_teachers {
+        margin-top: 120px;
+        text-align: center;
+    }
+
+    .container__teachers {
+        max-width: 520px;
+        margin-left: auto;
+        margin-right: auto;
+        padding: 0 15px;
+    }
+
+    .first__line__teachers {
+        display: flex;
+        justify-content: center;
+        margin-top: 40px;
+        flex-wrap: wrap;
+        gap: 20px 80px;
+    }
+
+    .teachers__card {
+        width: 205px;
+        text-align: center;
+        position: relative;
+    }
+
+    .teachers__card5, .teachers__card6, .teachers__card7, .teachers__card8 {
+        display: none;
+    }
+
+    .title__teacher1, .title__teacher2, .title__teacher3, .title__teacher4, .title__teacher5, .title__teacher6, .title__teacher7, .title__teacher8 {
+        max-width: 94px;
+        margin-left: auto;
+        margin-right: auto;
+        margin-top: 15px;
+        font-size: 16px;
+        font-weight: 500;
+        line-height: 1.3em;
+    }
+
+    
+    .line3 {
+        max-width: 184px;
+        margin-left: auto;
+        margin-right: auto;
+        margin-top: 15px;
+        margin-bottom: 0;
+        border: none;  /* Убираем стандартную рамку браузера */
+        height: 2px;          
+        background-color: rgba(255, 255, 255, 0.7);
+    }
+
+    .text__teacher {
+        margin-top: 15px;
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 1.3rem;
+    }
+
+    .teacher__img {
+        width: 204px;
+        width: 317px;
+    }
+
+    .second__line__teachers__hidden {
+        display: none;
+        margin-top: 20px;
+        justify-content: space-between;
+        flex-wrap: wrap; /* Позволяем переносить карточки на новую строку */
+        gap: 20px; /* Отступ между карточками */
+    }
+
+    .button-container2 {
+        display: grid; /* контейнер становится сеточным*/
+        place-items: center; /* сокращенная запись для двух свойств*/
+        margin-top: 40px; 
+    }
+    
+    .show-more {
+        padding: 16px 32px;
+        color: rgb(255, 255, 255);
+        font-family: Montserrat;
+        font-size: 12px;
+        font-weight: 400;
+        box-sizing: border-box;
+        border: 1.5px solid rgba(255, 255, 255, 0.3);
+        background-color: #181717;
+        text-align: center;
+        display: inline-block;
+    }
+
+
+    /*  О нас*/
+
+    .about {
+        box-sizing: border-box;
+        margin-top: 120px;
+        background-image: url(./img/about2.png);
+        padding: 60px 0;
+    }
+
+    .block__text__about {
+        width: 581px;
+        margin-top: 400px;
+        padding: 30px;
+        font-size: 14px; 
+    }
+    
+    .button2 {
+        box-sizing: border-box;
+        border: 2px solid rgb(255, 255, 255);
+        display: inline-block;
+        padding: 11px 32px;
+        font-size: 12px;
+        font-weight: 600;
+    }
+
+    
+    /* Контакты */
+    
+    .name__contacts {
+        margin-top: 60px;
+    }
+    
+    .block__contacts {
+        margin-top: 40px;
+    }
+    
+    .text__contacts {
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 3rem;
+    }
+    
+    .highlighted {
+        font-weight: 600;
+        margin-right: 7px;
+    }
+    
+    * {
+        box-sizing: border-box;
+    }
+    
+    .left__block {
+        margin-top: -5px;
+        width: 220px;
+    }
+    
+    .left__block .input__box {
+        margin-top: 15px;
+    }
+    
+    .input__box input {
+        font-size: 12px;
+        color: rgba(255, 255, 255, 0.4);
+        letter-spacing: 0.07em;
+        padding: 10px 0 9px 10px;
+    }
+    
+    .left__block .button3{
+        margin-top: 15px;
+        font-size: 12px;
+        font-weight: 600;
+        padding: 11px 28px;
+    }
+    
+    /* Общие стили для всех полей ввода */
+    .input__box input, .input__box textarea {
+        font-size: 12px;
+        padding: 10px 0 9px 10px;
+    }
+    
+    /* Стиль для текстового сообщения */
+    #message {
+        min-height: 40px; 
+        max-height: 120px; 
+    }
+    
+    
+    
+    /* Футер */
+    
+    .footer {
+        margin-top: 120px;
+    }
+    
+    .footer .container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    
+    
+    .name__logo {
+        display: flex; /* Используем flexbox для размещения названия и логотипа в строку */
+        align-items: center; /* Центрируем элементы по вертикали */
+        gap: 5px;
+    }
+    
+    .name__footer {
+        font-family: Jost;
+        font-size: 18px;
+        font-weight: 600;
+        letter-spacing: 0.01em;
+    }
+    
+    .logo2__img {
+        width: 25px;
+        height: auto;
+    }
+    
+    .social__icons {
+        display: flex; 
+        gap: 12px; 
+        margin-top: 5px;
+    }
+    
+    
+    .tg__img {
+        width: 20px;
+        height: auto;
+    }
+    
+    .vk__img {
+        width: 20px;
+        height: auto;
+    }
+    
+    .whatsapp__img {
+        width: 20px;
+        height: auto;
+    }
+    
+    .footer__list {
+        display: flex;
+        gap: 30px;
+    }
+    
+    .footer__link {
+        font-size: 12px;
+    }
+    
+    .footer__link:hover {
+        color: #F7DF06;
+    } 
+}
+
+
+@media (max-width: 712px) {
+    .reviews__card2, .reviews__card3 {
+        display: none;
+        display: none;
+    }
+}
+
+
+@media (max-width: 710px) {
+    .header__link {
+        display: none;
+    }
+
+    .menu {
+        display: flex;
+    }
+
+    .header {
+        padding: 20px 0;
+        background: rgba(0, 0, 0, 0.8); 
+    }
+
+    .header__logo {
+        width: 38px; 
+        height: auto;
+    }
+
+
+    /* Скрываем чекбокс */
+    .menu__toggle {
+        display: none; 
+    }
+
+    /* Стили для меню */
+    .menu__box {
+        display: block;
+        position: fixed;
+        visibility: hidden; /* изначально скрывает меню, делая его невидимым */
+        top: 0; /* верхняя граница элемента будет совпадать с верхней границей окна*/
+        left: -100%; /* элемент смещается влево на 100% своей ширины. То есть элемент будет находиться за пределами видимой части экрана слева*/
+        width: 100%; 
+        height: 100%; 
+        margin: 0;
+        padding: 80px 0;
+        list-style: none;
+        text-align: center;
+        background-color: #181717;
+        transition: left 0.25s ease; /* Плавный переход */
+    }
+    
+    .close {
+        position: absolute;
+        top: 20px; /* Расположение кнопки закрытия */
+        right: 20px; /* Расположение кнопки закрытия */
+        font-size: 40px; /* Размер шрифта для крестика */
+        color: #fff; /* Цвет крестика */
+        cursor: pointer; /* Указатель при наведении */
+    }
+
+    /* Элементы меню */
+    .menu__item {
+        display: block;
+        padding: 30px 24px;
+        color: #fff;
+        font-family: "Montserrat", sans-serif;
+        font-size: 20px;
+        font-weight: 400;
+        letter-spacing: 0.1em;
+        text-decoration: none;
+    }
+
+    .menu__item:hover {
+        color: #F7DF06;
+    }
+
+    /* Стили для кнопки гамбургера */
+    .menu__btn {
+        cursor: pointer;
+    }
+
+    /* Показать меню при нажатии на кнопку */
+    #menu__toggle:checked ~ .menu__box { /*селектор выбирает меню (.menu__box), если чекбокс с ID menu__toggle отмечен*/
+        visibility: visible;
+        left: 0; /* Перемещаем меню на экран */
+    }
+
+    .menu__icon:hover {
+        transform: scale(1.1);
+
+    }
+
+    .menu__box ul {
+        margin: 0;
+        padding: 0; 
+    }
+
+}
+
+
+@media (max-width: 670px) {
+        
+    .text__club {
+        width: 550px;
+        margin-left: auto;
+        margin-right: auto;
+        margin-top: 650px;
+        padding: 30px;
+        font-size: 17px;  
+    } 
+
+    .name__footer {
+        font-size: 17px;
+        font-weight: 600;
+    }
+    
+    .logo2__img {
+        width: 25px;
+        height: auto;
+    }
+
+    .footer__list {
+        display: flex;
+        gap: 20px;
+    }
+    
+    .footer__link {
+        font-size: 12px;
+    }
+}
+
+
+@media (max-width: 650px) {
+    .block__text__about {
+        width: 450px;
+        margin-top: 400px;
+        padding: 30px;
+        font-size: 14px; 
+    }
+    }
+
+
+@media (max-width: 610px) {
+    
+    .text__club {
+        width: 450px;
+        margin-left: auto;
+        margin-right: auto;
+        margin-top: 650px;
+        padding: 30px;
+        font-size: 16px;  
+    } 
+
+    .right {
+        display: none;
+    }
+
+    .footer__nav {
+        display: none;
+    }
+    
+    .footer {
+        margin-top: 100px;
+    }
+    
+    .footer .container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    
+    
+    .name__logo {
+        display: flex; /* Используем flexbox для размещения названия и логотипа в строку */
+        align-items: center; /* Центрируем элементы по вертикали */
+        gap: 5px;
+    }
+    
+    .name__footer {
+        font-family: Jost;
+        font-size: 18px;
+        font-weight: 600;
+        letter-spacing: 0.01em;
+    }
+    
+    .logo2__img {
+        width: 25px;
+        height: auto;
+    }
+    
+    .social__icons {
+        display: flex; 
+        gap: 12px; 
+        margin-top: 5px;
+    }
+    
+    
+    .tg__img {
+        width: 20px;
+        height: auto;
+    }
+    
+    .vk__img {
+        width: 20px;
+        height: auto;
+    }
+    
+    .whatsapp__img {
+        width: 20px;
+        height: auto;
+    }
+    
+    .footer__list {
+        display: flex;
+        gap: 30px;
+    }
+    
+    .footer__link {
+        font-size: 12px;
+    }
+    
+    .footer__link:hover {
+        color: #F7DF06;
+    } 
+
+
+
+    .phone {
+        display: block;
+    }
+
+    .name__logo__phone {
+        display: flex; /* Используем flexbox для размещения названия и логотипа в строку */
+        align-items: center; /* Центрируем элементы по вертикали */
+        gap: 5px;
+    }
+    
+    .name__footer__phone {
+        font-family: Jost;
+        font-size: 22px;
+        font-weight: 600;
+    }
+    
+    .logo2__img {
+        width: 36px;
+        height: auto;
+    }
+    
+    .social__icons__phone {
+        margin-top: 15px;
+    }
+    
+    .tg__img {
+        width: 35px;
+        height: auto;
+        margin-right: 20px;
+    }
+    
+    .vk__img {
+        width: 35px;
+        height: auto;
+        margin-right: 20px;
+    }
+    
+    .whatsapp__img {
+        width: 35px;
+        height: auto;
+    }
+
+    ul {
+        list-style: none;
+        margin: 0;
+    }
+    
+    .footer__list__phone{
+        margin-top: 20px;
+        margin-left: -40px;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .footer__link__phone {
+        font-size: 16px;
+    }
+
+    .footer__link__phone:hover {
+        color: #F7DF06;
+    }
+
+    .line2 {
+        width: 450px;
+    }
+}
+
+
+
+@media (max-width: 550px) {
+
+    .card__item {
+        height: 350px;
+        min-width: 300px;
+    }
+
+    .slider-wrapper {
+        overflow: hidden;
+        max-width: 1400px;
+        margin: 0 40px; /* Установите отступы по бокам */
+    }
+
+    .container__reviews {
+        height: 520px;
+    }
+
+    /* .text__reviews {
+        font-size: 14px;
+        width: 200px;
+    }  */
+
+}
+
+
+@media (max-width: 515px) {
+    .block__text__about {
+        width: 340px;
+        margin-top: 400px;
+        padding: 30px;
+        font-size: 14px; 
+    }
+    } 
+    
+@media (max-width: 510px) {
+        
+    .text__club {
+        width: 320px;
+        margin-left: auto;
+        margin-right: auto;
+        margin-top: 650px;
+        padding: 25px;
+        font-size: 15px;  
+    } 
+
+    .line2 {
+        width: 350px;
+    }
+}
+
+
+@media (max-width: 500px) {
+
+    .author__reviews {
+        font-size: 13px;
+    }
+
+    .text__reviews {
+        font-size: 14px;
+    } 
+
+}
+
+/* @media (max-width: 482px) {
+    .show-more {
+        margin-left: 100px;
+    }
+} */
+
+
+@media (max-width: 440px) {
+    
+    .text__reviews {
+        font-size: 14px;
+    } 
+
+    .card__item {
+        height: 400px;
+        min-width: 300px;
+    }
+
+    .container__reviews {
+        height: 510px;
+    }
+}
+
+@media (max-width: 400px) {
+    
+    .card__item {
+        height: 350px;
+        min-width: 300px;
+    }
+
+    .slider-wrapper {
+        overflow: hidden;
+        max-width: 1400px;
+        margin: 0 20px; 
+    }
+
+    .container__reviews {
+        height: 520px;
+    }
+
+    .text__reviews {
+        font-size: 12px;
+    }  
+
+    .author__reviews {
+        font-size: 13px;
+    }
+}
+
+
+
+@media (max-width: 360px) {
+
+
+    * {
+        box-sizing: border-box;
+    }
+    .container {
+        max-width: 330px;
+        margin-left: auto;
+        margin-right: auto;
+        padding: 0 15px;
+    }
+
+    h2 {
+        font-size: 22px;
+        font-weight: 600;
+    }
+
+    /* Главная */
+
+    .menu {
+        display: flex;
+    }
+    
+    .menu__icon {
+        max-width: none; /* Убираем ограничение */
+    }
+
+    .welcome {
+        min-height: 410px;
+        background-image: url("./img/home.png");
+    }
+
+    .welcome__text {
+        margin-top: 150px; 
+    }
+
+    .welcome__title {
+        font-size: 40px;
+    }
+
+    .welcome__subtitle {
+        margin-top: 5px;
+        font-size: 12px;
+        font-weight: 500 ;
+    }
+
+    /* Курсы */
+
+    .name {
+        margin-top: 50px;
+    }
+
+    .container__phone {
+        max-width: 280px;
+        margin-left: auto;
+        margin-right: auto;
+        padding: 0 10px;
+        flex-direction: column; 
+        align-items: center; 
+        
+    }
+
+    .courses .container__block__cards {
+        display: flex;
+        flex-wrap: wrap; 
+        justify-content: center; 
+        gap: 15px 30px; /* расстояние между карточками */
+        margin: 30px 0 0 0; 
+        padding: 0; 
+    }
+    
+    .courses__card7, .courses__card8, .courses__card9, .courses__card10, .courses__card__yellow1, .courses__card__yellow2 {
+        display: none;
+    }
+
+    .hidden__cards {
+        display: none;
+        flex-wrap: wrap; 
+        justify-content: center; 
+        gap: 20px; /* расстояние между карточками */
+        margin: 20px 0 0 0; 
+        padding: 0; 
+    }
+    
+    .courses__card {
+        width: 110px;
+    }
+    
+    .courses__card__yellow {
+        width: 120px; 
+    }
+    
+    .courses__card__yellow__hidden1 {
+        width: 120px;
+        text-align: center;   
+    }
+    
+    .courses__card__yellow__hidden2 {
+        width: 120px;
+        text-align: center;   
+    }
+    
+    .courses__img {
+        width: 90%;
+        height: auto;
+    }
+    
+    .title {
+        font-size: 8.63px;
+        margin-top: -5px;
+    }
+    
+    .intensiv {
+        font-size: 9px;
+        margin-top: -8px;
+    }
+    
+    .price__courses {
+        font-size: 8.63px;
+        margin-top: -7px;
+    }
+    
+    .price__yellow {
+        font-size: 8.63px;
+        margin-top: -8px;
+    }
+
+    .button-container1 {
+        display: grid; 
+        place-items: center; 
+        margin-top: 40px;
+    }
+
+    .show__more__phone {
+        padding: 15px 16px;
+        color: rgb(255, 255, 255);
+        font-family: Montserrat;
+        font-size: 15px;
+        font-weight: 400;
+        box-sizing: border-box;
+        border: 1.5px solid rgba(255, 255, 255, 0.3);
+        background-color:  #181717;
+        text-align: center;
+        display: inline-block;
+    }
+
+    .show__more__phone:hover {
+        border: 1.5px solid #F7DF06;
+    }
+
+
+    .courses__card__yellow__hidden1:hover,
+    .courses__card__yellow__hidden2:hover {
+        transform: scale(1.05);  
+    }
+    
+    .courses__img11, .courses__img12 {
+        transition: transform 0.2s;
+    }
+    
+    .courses__card__yellow__hidden1:hover .courses__img11,
+    .courses__card__yellow__hidden2:hover .courses__img12 {
+        transform: scale(1.05);
+    }
+    
+    .intensiv, .price__yellow {
+        transition: transform 0.2s; /* Плавный переход для текста */
+    }
+    
+    .courses__card__yellow__hidden1:hover .intensiv,
+    .courses__card__yellow__hidden2:hover .price__yellow
+    .courses__card__yellow__hidden2:hover .title {
+        transform: scale(1.05); /* Увеличение текста на 5% */
+    }
+
+    /* Услуги */
+
+    .name__service {
+        margin-top: 100px;
+    }
+
+    .main__line {
+        flex-direction: column; /* Располагает карточки вертикально */
+        align-items: center; /* Центрирует карточки по горизонтали */
+        display: flex;
+        justify-content: space-between;
+        margin-top: 40px;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    
+    .service__card {
+        width: 200px;
+        text-align: center;
+    }
+    
+    .title__service {
+        font-size: 14px;
+        margin-bottom: 0;
+        font-weight: 400;
+    }
+    
+    hr {
+        margin-top: 5px;
+        margin-bottom: 0;
+        border: none;  
+        height: 1px;          
+        background-color: rgba(255, 255, 255, 0.7);
+    }
+    
+    .text__service {
+        margin-top: 5px;
+        font-size: 10px;
+        line-height: 155%;
+        font-weight: 400;
+    }
+
+    .text__service2 {
+        max-width: 150px;
+        margin-left: auto;
+        margin-right: auto;
+        font-size: 10px;
+        text-align: center;
+    }
+
+    .text__service3 {
+        max-width: 114px;
+        margin-left: auto;
+        margin-right: auto;
+        font-size: 10px;
+        text-align: center;
+    }
+    
+    .second__line {
+        flex-direction: column; /* Располагает карточки вертикально */
+        align-items: center; /* Центрирует карточки по горизонтали */
+        display: flex;
+        justify-content: space-between;
+        margin-top: 60px;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 15px;
+    }
+
+
+
+    /* Гёте-экзамен */
+
+    .name__exam {
+        margin-top: 100px;
+    }
+
+    .description {
+        margin-top: 20px;
+        font-size: 13px;   
+        line-height: 1.55;
+    }
+
+    .container__exam {
+        max-width: 330px;
+        margin-left: auto;
+        margin-right: auto;
+        padding: 0 10px;
+    }
+
+    .block__exam {
+        display: none;
+    } 
+
+    .block__exam__phone {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 20px;
+        flex-wrap: wrap;
+        gap: 25px;
+    }
+
+    .exam__card__phone1 {
+        width: 135px;
+        margin-left: auto;
+        margin-right: auto;
+        text-align: center;
+    }
+
+    .exam__card__phone2 {
+        width: 164px;
+        margin-left: auto;
+        margin-right: auto;
+        text-align: center;
+    }
+
+    .exam__card__phone3 {
+        width: 216px;
+        margin-left: auto;
+        margin-right: auto;
+        text-align: center;
+    }
+
+    .exam__img {
+        width: 40px;
+        height: auto;
+        margin-bottom: -5px;
+    }
+
+    .title__exam {
+        margin-top: 10px;
+        font-size: 14px;
+    }
+
+    .text__exam {
+        margin-top: 10px;
+        font-size: 10px;
+        line-height: 1.6;
+    }
+
+    .container_levels {
+        max-width: 260px;
+        margin-left: auto;
+        margin-right: auto;
+        padding: 0 15px;
+    }
+
+    .line2 {
+        margin-top: 25px;
+        width: 250px;
+    }
+
+    .levels__card {
+        width: 102px;
+        text-align: center;
+    }
+
+    .title__levels {
+        font-size: 36px;
+        margin-top: 30px;
+    }
+
+    .text__levels {
+        font-size: 14px;
+        margin-top: 1px;
+    }
+
+    .time__levels {
+        font-size: 12px;
+    }
+
+    /* Разговорный клуб */
+
+    .club {
+        box-sizing: border-box;
+        background-image: url(./img/club3.png);
+        margin-top: 100px;
+        padding: 50px 0;
+        min-height: 360px;
+    }
+
+    .text__club {
+        width: 320px;
+        margin-top: 122px;
+        padding: 20px 10px;
+        font-size: 12px;  
+    }
+
+    /* Запись в разговорный клуб */
+
+    .container__tablet {
+        max-width: 240px;
+        margin-left: auto;
+        margin-right: auto;
+        padding: 0 15px;
+    }
+
+    .name__pass {
+        margin-top: 50px;
+    }
+
+    .block__pass {
+        margin-top: 40px;
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+
+    .pass__card {
+        width: 240px;
+        height: 285px;
+    }
+
+    .name__card__pass {
+        margin-top: 25px;
+        font-size: 20px;
+        font-weight: 700;
+        line-height: 1.2;
+    }
+
+    .punkt__container1 {
+        margin-left: 28px;
+        margin-top: 10px;
+        margin-bottom: 0;
+    }
+
+    .punkt__img {
+        width: 15px;
+        height: auto;
+        margin-right: 0px;
+    }
+
+    .punkt {
+        font-size: 14px;
+    }
+
+    .punkt__container2 {
+        margin-left: 28px;
+        margin-top: -15px;
+        margin-bottom: 0;
+    }
+
+    .punkt__container3 {
+        margin-left: 28px;
+        margin-top: -15px;
+        margin-bottom: 0;
+    }
+
+    .price {
+        margin-top: 10px;
+        font-size: 20px;
+        font-weight: 500;
+    }
+
+    .button1 {
+        margin-top: -4px;
+        display: inline-block;
+        padding: 15.5px 30px;
+        font-size: 15px;
+    }
+
+    .link__pass {
+        font-size: 12px;
+        font-weight: 400;
+        margin-top: 35px;
+    }
+
+    /* Преподаватели */
+
+    .name_teachers {
+        margin-top: 100px;
+        text-align: center;
+    }
+
+    .container__teachers {
+        max-width: 230px;
+        margin-left: auto;
+        margin-right: auto;
+        padding: 0 23px;
+    }
+
+    .first__line__teachers {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 40px;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+
+    .teachers__card {
+        width: 205px;
+        text-align: center;
+        position: relative;
+    }
+
+    .teachers__card5, .teachers__card6, .teachers__card7, .teachers__card8 {
+        display: none;
+    }
+
+    .title__teacher1, .title__teacher2, .title__teacher3, .title__teacher4, .title__teacher5, .title__teacher6, .title__teacher7, .title__teacher8 {
+        max-width: 94px;
+        margin-left: auto;
+        margin-right: auto;
+        margin-top: 15px;
+        font-size: 16px;
+        font-weight: 500;
+        line-height: 1.3em;
+    }
+
+
+    .line3 {
+        max-width: 184px;
+        margin-left: auto;
+        margin-right: auto;
+        margin-top: 15px;
+        margin-bottom: 0;
+        border: none;  /* Убираем стандартную рамку браузера */
+        height: 2px;          
+        background-color: rgba(255, 255, 255, 0.7);
+    }
+    .text__teacher {
+        margin-top: 15px;
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 1.3rem;
+    }
+
+    .second__line__teachers__hidden {
+        display: none;
+    }
+
+    /* #more:target + .second__line__teachers__hidden {
+        display: flex;
+    } */
+    
+    .teacher__img {
+        width: 184px;
+        height: auto;
+    }
+
+    .button-container2 {
+        display: grid;
+        place-items: center; 
+        margin-top: 40px; 
+    }
+    
+    .show-more {
+        padding: 15px 20px;
+        color: rgb(255, 255, 255);
+        font-family: Montserrat;
+        font-size: 15px;
+        font-weight: 400;
+        box-sizing: border-box;
+        border: 1.5px solid rgba(255, 255, 255, 0.3);
+        background-color: #181717;
+        text-align: center;
+        display: inline-block;
+        white-space: nowrap;
+        position: relative;
+        left: -22px;
+    }
+
+    .show-more:hover {
+        border: 1.5px solid #F7DF06;
+    }
+
+    /* Отзывы */
+
+    .name__reviews {
+        max-width: 320px;
+        margin-top: 100px;
+        margin-left: auto;
+        margin-right: auto;
+        padding: 0 15px;
+    }
+
+    .container__reviews {
+        height: 460px;
+    }
+
+    .card__item {
+        height: 350px;
+        min-width: 300px;
+        padding: 50px 20px;
+    }
+
+    .slider-wrapper {
+        margin: 0 15px; /* Установите отступы по бокам */
+    }
+    
+    /*  О нас*/
+
+    .about {
+        min-height: 450px;
+        box-sizing: border-box;
+        margin-top: 100px;
+        background-image: url(./img/about3.png);
+        padding: 50px 0;
+
+    }
+
+    .block__text__about {
+        width: 320px;
+        margin-top: 100px;
+        padding: 30px;
+        font-size: 12px; 
+    }
+    
+    .button2 {
+        box-sizing: border-box;
+        border: 2px solid rgb(255, 255, 255);
+        display: inline-block;
+        padding: 13.5px 46px;
+        font-size: 15px;
+        font-weight: 400;
+    }
+
+    
+    /* Контакты */
+    
+    .name__contacts {
+        margin-top: 50px;
+    }
+    
+    .block__contacts {
+        margin-top: 20px;
+    }
+    
+    .text__contacts {
+        font-size: 12px;
+        font-weight: 400;
+        line-height: 3.3;
+    }
+    
+    .highlighted {
+        font-weight: 600;
+        margin-right: 7px;
+    }
+    
+    * {
+        box-sizing: border-box;
+    }
+    
+    .left__block {
+        display: none;
+    }
+    
+    .left__block .input__box {
+        margin-top: 15px;
+    }
+    
+    .input__box input {
+        font-size: 12px;
+        color: rgba(255, 255, 255, 0.4);
+        letter-spacing: 0.07em;
+        padding: 10px 0 9px 10px;
+    }
+    
+    .left__block .button3{
+        margin-top: 15px;
+        font-size: 12px;
+        font-weight: 600;
+        padding: 11px 28px;
+    }
+    
+    /* Общие стили для всех полей ввода */
+    .input__box input, .input__box textarea {
+        font-size: 12px;
+        padding: 10px 0 9px 10px;
+    }
+    
+    /* Стиль для текстового сообщения */
+    #message {
+        min-height: 40px; 
+        max-height: 120px; 
+    }
+    
+    
+    
+    /* Футер */
+
+    .right {
+        display: none;
+    }
+
+    .footer__nav {
+        display: none;
+    }
+    
+    .footer {
+        margin-top: 100px;
+    }
+    
+    .footer .container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    
+    
+    .name__logo {
+        display: flex; /* Используем flexbox для размещения названия и логотипа в строку */
+        align-items: center; /* Центрируем элементы по вертикали */
+        gap: 5px;
+    }
+    
+    .name__footer {
+        font-family: Jost;
+        font-size: 18px;
+        font-weight: 600;
+        letter-spacing: 0.01em;
+    }
+    
+    .logo2__img {
+        width: 25px;
+        height: auto;
+    }
+    
+    .social__icons {
+        display: flex; 
+        gap: 12px; 
+        margin-top: 5px;
+    }
+    
+    
+    .tg__img {
+        width: 20px;
+        height: auto;
+    }
+    
+    .vk__img {
+        width: 20px;
+        height: auto;
+    }
+    
+    .whatsapp__img {
+        width: 20px;
+        height: auto;
+    }
+    
+    .footer__list {
+        display: flex;
+        gap: 30px;
+    }
+    
+    .footer__link {
+        font-size: 12px;
+    }
+    
+    .footer__link:hover {
+        color: #F7DF06;
+    } 
+
+
+
+    .phone {
+        display: block;
+    }
+
+    .name__logo__phone {
+        display: flex; /* Используем flexbox для размещения названия и логотипа в строку */
+        align-items: center; /* Центрируем элементы по вертикали */
+        gap: 5px;
+        flex-wrap: wrap;
+    }
+    
+    .name__footer__phone {
+        font-family: Jost;
+        font-size: 22px;
+        font-weight: 600;
+    }
+    
+    .logo2__img {
+        width: 36px;
+        height: auto;
+    }
+    
+    .social__icons__phone {
+        margin-top: 15px;
+        flex-wrap: wrap;
+    }
+    
+    .tg__img {
+        width: 35px;
+        height: auto;
+        margin-right: 20px;
+    }
+    
+    .vk__img {
+        width: 35px;
+        height: auto;
+        margin-right: 20px;
+    }
+    
+    .whatsapp__img {
+        width: 35px;
+        height: auto;
+    }
+
+    ul {
+        list-style: none;
+        margin: 0;
+    }
+    
+    .footer__list__phone{
+        margin-top: 20px;
+        margin-left: -40px;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .footer__link__phone {
+        font-size: 16px;
+    }
+
+    .footer__link__phone:hover {
+        color: #F7DF06;
+    }
+}
+
+
+@media (max-width: 340px) {
+
+    .club {
+        box-sizing: border-box;
+        background-image: url(./img/club3.png);
+        margin-top: 100px;
+        padding: 50px 0;
+        min-height: 360px;
+    }
+
+    .text__club {
+        width: 250px;
+        margin-top: 122px;
+        padding: 20px 10px;
+        font-size: 12px;  
+    }
+}
+
+@media (max-width: 280px) {
+
+    .club {
+        box-sizing: border-box;
+        background-image: url(./img/club3.png);
+        margin-top: 100px;
+        padding: 50px 0;
+        min-height: 360px;
+    }
+
+    .text__club {
+        width: 180px;
+        margin-top: 122px;
+        padding: 20px 10px;
+        font-size: 12px;  
+    }
+}
